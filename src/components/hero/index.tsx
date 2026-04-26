@@ -15,7 +15,7 @@ export default function Hero() {
       <div className="absolute inset-0 bg-radial-gold opacity-70" />
 
       <div className="relative z-10 mx-auto flex min-h-screen max-w-7xl flex-col justify-center px-6 pt-32 pb-20 lg:px-10">
-        <div className="max-w-3xl animate-fade-up">
+        <div className="max-w-4xl animate-fade-up">
           <span className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-ink/40 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.2em] text-gold backdrop-blur">
             <span className="h-1.5 w-1.5 rounded-full bg-gold" />
             Imobiliária Premium · Goiás

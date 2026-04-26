@@ -40,7 +40,7 @@ export default function Diferenciais() {
   return (
     <section id="diferenciais" className="py-28 md:py-36">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
-        <div className="mx-auto max-w-3xl text-center">
+        <div className="mx-auto max-w-4xl text-center">
           <span className="text-xs font-medium uppercase tracking-[0.25em] text-gold">
             Diferenciais
           </span>

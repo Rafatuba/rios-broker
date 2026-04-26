@@ -4,7 +4,7 @@ export default function Atendimento() {
   return (
     <section className="relative overflow-hidden bg-ink py-28 md:py-36">
       <div className="absolute inset-0 bg-radial-gold opacity-50" />
-      <div className="relative mx-auto max-w-4xl px-6 text-center lg:px-10">
+      <div className="relative mx-auto max-w-5xl px-6 text-center lg:px-10">
         <span className="text-xs font-medium uppercase tracking-[0.25em] text-gold">
           Atendimento
         </span>
