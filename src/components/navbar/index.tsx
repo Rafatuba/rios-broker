@@ -1,11 +1,11 @@
-import iconRB from "/RB-icon.png";
+import iconRB from "/RB-icon-Copia.png";
 
 export default function Navbar() {
   return (
     <header className="fixed top-0 z-50 w-full border-b border-border/40 bg-background/70 backdrop-blur-xl">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-10">
         <a href="#top" className="flex gap-2 items-center justify-center">
-          <img src={iconRB} alt="Rios Broker" width={85} />
+          <img src={iconRB} alt="Rios Broker" width={50} />
           <span className="font-serif text-2xl font-semibold tracking-tight text-foreground">
             Rios
           </span>

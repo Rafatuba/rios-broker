@@ -1,5 +1,5 @@
 import { Laptop, MapPin, MessageCircle, Phone, Smartphone } from "lucide-react";
-import iconRB from "/RB-icon.png";
+import iconRB from "/RB-icon-Copia.png";
 
 export default function Footer() {
   return (
@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-4">
           <div className="md:col-span-2">
             <div className="flex items-center gap-2">
-              <img src={iconRB} alt="Rios Broker" width={85} />
+              <img src={iconRB} alt="Rios Broker" width={50} />
               <span className="font-serif text-2xl font-semibold text-foreground">
                 Rios
               </span>
